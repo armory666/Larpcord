@@ -3,6 +3,15 @@
 All notable changes to Larpcord are documented here. Release notes are also attached to each
 GitHub release.
 
+## Unreleased
+
+- Animated Status now cycles your real Discord custom status through frames every few seconds, with
+  rate-limit backoff and original-status restore, instead of only animating locally.
+- Added Phoenix Mode, an optional performance profile that removes transitions, backdrop blur,
+  animated decorations, promo surfaces, and autoplaying media to reduce frame drops.
+- Settings trimmed to Home, Plugins, Theme, Keybinds, Notifications, and Diagnostics by removing
+  duplicate tabs.
+
 ## 0.1.0
 
 First public release.

@@ -18,6 +18,10 @@ no account required.
 - **Notification center** — local alert sounds for keywords and servers, quiet hours, and a running
   feed of incoming messages.
 - **Voice visualizer** — animated speaking indicators and profile pictures in voice channels.
+- **Phoenix Mode** — optional performance profile that strips transitions, backdrop blur, animated
+  decorations, promo surfaces, and autoplaying media to cut frame drops.
+- **Animated Status** — cycles your real Discord custom status through a list of frames every few
+  seconds, with an optional shimmer and glow.
 - **Diagnostics** — build info, plugin runtime health, captured renderer errors, and a local-only
   support bundle you can save or copy.
 - **Backup & restore** — export plugins, themes, and settings to one JSON file and restore them on
