@@ -1,0 +1,17 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Local release staging — upload these to GitHub Releases, do not commit them
+dist-release/
+*.exe
+*.blockmap
+SHA256SUMS.txt
+*.log
+
+# Node (only if tooling is added later)
+node_modules/
